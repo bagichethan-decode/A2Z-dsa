@@ -1,20 +1,15 @@
-public class SelectionSort {
-    public static void selectionSort(int[] arr) {
-        int n = arr.length;
-
+class Solution {
+    public int[] sortArray(int[] nums) {
+        int n = nums.length;
         for (int i = 0; i < n - 1; i++) {
             int minIdx = i;
-
             for (int j = i + 1; j < n; j++) {
-                if (arr[j] < arr[minIdx]) {
-                    minIdx = j;
-                }
+                if (nums[j] < nums[minIdx]) minIdx = j;
             }
-            if (minIdx != i) {
-                int temp = arr[minIdx];
-                arr[minIdx] = arr[i];
-                arr[i] = temp;
-            }
+            int temp = nums[minIdx];
+            nums[minIdx] = nums[i];
+            nums[i] = temp;
         }
+        return nums;
     }
 }
