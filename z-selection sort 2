@@ -10,7 +10,6 @@ public class SelectionSort {
                     minIdx = j;
                 }
             }
-
             if (minIdx != i) {
                 int temp = arr[minIdx];
                 arr[minIdx] = arr[i];
