@@ -1,13 +1,10 @@
 def quicksort(arr):
-    # Base case: lists with 0 or 1 element are already sorted
     if len(arr) <= 1:
         return arr
 
     pivot = arr[-1]  # Pick the last element as the pivot
 
-    # Split the remaining elements into two lists
     left = [x for x in arr[:-1] if x <= pivot]   # Smaller or equal to pivot
     right = [x for x in arr[:-1] if x > pivot]   # Greater than pivot
 
-    # Recursively sort both sides and combine them
     return quicksort(left) + [pivot] + quicksort(right)
